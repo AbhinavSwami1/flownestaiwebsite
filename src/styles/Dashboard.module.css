@@ -1,0 +1,167 @@
+.container {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f8fafc;
+  font-family: 'Inter', sans-serif;
+}
+
+.sidebar {
+  width: 240px;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(16px);
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+.logo span {
+  color: #a5f3fc;
+}
+
+.navLinks {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.navLinks a {
+  color: #f1f5f9;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.navLinks a:hover,
+.navLinks .active {
+  color: #38bdf8;
+}
+
+.logout {
+  margin-top: auto;
+  color: #ef4444 !important;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.main {
+  flex: 1;
+  padding: 3rem 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.welcomeCard {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 2rem;
+  border-radius: 18px;
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.12);
+  text-align: left;
+}
+
+.welcomeCard h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.welcomeCard p {
+  color: #cbd5e1;
+}
+
+.cardsRow {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 280px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 0 20px rgba(94, 234, 212, 0.08);
+  transition: 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 0 30px rgba(94, 234, 212, 0.2);
+}
+
+.cardIcon {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+  color: #67e8f9;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  color: #cbd5e1;
+  margin-bottom: 1rem;
+}
+
+.card button {
+  background-color: #38bdf8;
+  color: #0f172a;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.card button:hover {
+  background-color: #0ea5e9;
+}
+
+.savedSection {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1.5rem;
+  border-radius: 14px;
+  box-shadow: 0 0 25px rgba(0, 255, 200, 0.06);
+}
+
+.savedSection h2 {
+  margin-bottom: 1rem;
+  color: #67e8f9;
+}
+
+.savedSection ul {
+  list-style: none;
+  padding: 0;
+  color: #cbd5e1;
+}
+
+.savedSection li {
+  margin-bottom: 0.6rem;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.savedSection li::before {
+  content: '✔';
+  position: absolute;
+  left: 0;
+  color: #38bdf8;
+}

@@ -1,0 +1,103 @@
+.navbar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  padding: 20px 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+
+  /* 👇 ADD ONLY THESE FOR BACKGROUND */
+  background: rgba(10, 25, 47, 0.75); /* 👈 highlighted glass color */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(100, 255, 218, 0.1); /* optional border */
+  box-shadow: 0 2px 10px rgba(0, 255, 200, 0.08);    /* subtle glass shadow */
+}
+.scrolled {
+  background: rgba(10, 25, 47, 0.7);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0, 255, 200, 0.08);
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #64FFDA;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.menu li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.2s ease-in-out;
+}
+
+.menu li a:hover {
+  color: #64FFDA;
+}
+
+.auth {
+  display: flex;
+  gap: 14px;
+}
+
+/* === 3D Glass Button === */
+.glassBtn {
+  background: rgba(255, 255, 255, 0.05);
+  color: #64FFDA;
+  border: 1px solid #64FFDA88;
+  padding: 10px 22px;
+  border-radius: 10px;
+  backdrop-filter: blur(6px);
+  font-weight: 500;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  box-shadow: 0 8px 16px rgba(100, 255, 218, 0.1);
+}
+
+.glassBtn:hover {
+  background: #64FFDA;
+  color: #0a192f;
+  box-shadow: 0 12px 20px rgba(100, 255, 218, 0.3);
+  transform: translateY(-2px);
+}
+
+/* === 3D Neon Button === */
+.neonBtn {
+  background: linear-gradient(135deg, #64FFDA, #00ffd5);
+  color: #0a192f;
+  padding: 10px 26px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 0 20px rgba(100, 255, 218, 0.4);
+  transition: all 0.3s ease;
+  transform: perspective(1px) translateZ(0);
+}
+
+.neonBtn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 0 30px rgba(100, 255, 218, 0.6);
+}

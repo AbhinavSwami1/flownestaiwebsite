@@ -1,0 +1,110 @@
+.pricingSection {
+  padding: 80px 30px;
+  text-align: center;
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+}
+
+.heading {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cardsWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  backdrop-filter: blur(14px);
+  padding: 30px;
+  width: 300px;
+  transition: 0.4s ease-in-out;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transform-style: preserve-3d;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card:hover {
+  transform: scale(1.05) rotateX(5deg);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+}
+
+.card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #00c6ff;
+}
+
+.price span {
+  font-size: 1rem;
+  color: #aaa;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.card ul li {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.button {
+  background: #00c6ff;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  background: #0072ff;
+  transform: scale(1.05);
+}
+
+/* Tier-specific glow borders */
+.basic {
+  border-top: 4px solid #00c6ff;
+}
+
+.pro {
+  border-top: 4px solid #4caf50;
+}
+
+.enterprise {
+  border-top: 4px solid #ff5722;
+}
+
+/* Mobile responsive */
+@media screen and (max-width: 768px) {
+  .cardsWrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+}

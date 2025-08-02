@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&display=swap');
+
+.container {
+  height: 100vh;
+  background: linear-gradient(135deg, #0A192F, #020c1b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Space Grotesk', sans-serif;
+  padding: 20px;
+}
+
+.glassBox {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+  padding: 40px;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+  width: 400px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.heading {
+  font-size: 28px;
+  color: #64FFDA;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.heading span {
+  color: white;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form input {
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.form input::placeholder {
+  color: #ccc;
+}
+
+.form input:focus {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid #64FFDA;
+}
+
+.form button {
+  background: linear-gradient(135deg, #64FFDA, #32c3ac);
+  color: #0A192F;
+  padding: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.form button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 25px rgba(100, 255, 218, 0.3);
+}
+
+.or {
+  text-align: center;
+  color: #999;
+  font-size: 13px;
+  margin-top: -5px;
+}
+
+.googleBtn {
+  background: rgba(255, 255, 255, 0.09);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.googleBtn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: scale(1.02);
+}
+
+.googleBtn img {
+  width: 20px;
+  height: 20px;
+}
+
+.linkWrap {
+  text-align: right;
+}
+
+.linkWrap a {
+  font-size: 12px;
+  color: #64FFDA;
+  text-decoration: none;
+}
+
+.form p {
+  text-align: center;
+  font-size: 13px;
+  color: #aaa;
+}
+
+.form a {
+  color: #64FFDA;
+  text-decoration: none;
+}

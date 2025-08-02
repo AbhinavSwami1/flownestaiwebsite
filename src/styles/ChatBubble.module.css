@@ -1,0 +1,97 @@
+.chatButton {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #38bdf8;
+  color: #0f172a;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 9999;
+  transition: all 0.3s ease;
+}
+
+.chatButton:hover {
+  transform: scale(1.05);
+  background: #0ea5e9;
+}
+
+.chatBox {
+  position: fixed;
+  bottom: 100px;
+  right: 24px;
+  width: 320px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 1rem;
+  z-index: 9998;
+  color: #f1f5f9;
+  box-shadow: 0 0 40px rgba(56, 189, 248, 0.15);
+  display: flex;
+  flex-direction: column;
+}
+
+.chatBox h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  color: #38bdf8;
+}
+
+.messages {
+  font-size: 0.9rem;
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 0.8rem;
+  max-height: 180px;
+}
+
+.bot {
+  text-align: left;
+  margin: 0.3rem 0;
+}
+
+.user {
+  text-align: right;
+  margin: 0.3rem 0;
+  color: #38bdf8;
+}
+
+.inputRow {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.inputRowInput {
+  flex: 1;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #f1f5f9;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.inputRowButton {
+  padding: 0.6rem 0.8rem;
+  background-color: #38bdf8;
+  color: #0f172a;
+  font-weight: bold;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.inputRowButton:hover {
+  background: #0ea5e9;
+}
