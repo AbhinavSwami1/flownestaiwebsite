@@ -1,0 +1,27 @@
+/* ServiceDetail.module.css */
+
+.container {
+  padding: 80px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  color: #0a192f;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #64ffda;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.type {
+  font-size: 18px;
+  color: #888;
+  margin-top: 10px;
+}

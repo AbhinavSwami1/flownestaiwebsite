@@ -9,15 +9,30 @@ export default function ContactForm() {
     setForm(prev => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true); // ✅ Show thank you
-    setForm({ name: '', email: '', message: '' });
+    try {
+      const res = await fetch('http://localhost:5050/api/contact', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(form),
+      });
 
-    // Optional: Auto-hide after 5s
-    setTimeout(() => {
-      setSubmitted(false);
-    }, 5000);
+      const data = await res.json();
+
+      if (res.ok) {
+        setSubmitted(true);
+        setForm({ name: '', email: '', message: '' });
+        setTimeout(() => setSubmitted(false), 5000);
+      } else {
+        alert(`❌ Failed: ${data.error || 'Unknown error'}`);
+      }
+    } catch (err) {
+      alert('❌ Something went wrong.');
+      console.error(err);
+    }
   };
 
   return (
